@@ -1,0 +1,58 @@
+{
+  "platforms": [
+    {
+      "source": "weibo",
+      "sourceName": "微博",
+      "listName": "热搜榜",
+      "updatedAt": "2026-05-19T08:00:00.000Z",
+      "items": [
+        { "rank": 1, "title": "春日赏花攻略火了", "heat": "892万", "url": "https://s.weibo.com/weibo?q=春日赏花" },
+        { "rank": 2, "title": "某明星官宣恋情", "heat": "756万", "url": "https://s.weibo.com/weibo?q=官宣" },
+        { "rank": 3, "title": "AI 编程入门课", "heat": "623万", "url": "https://s.weibo.com/weibo?q=AI编程" },
+        { "rank": 4, "title": "城市马拉松报名", "heat": "512万", "url": "https://s.weibo.com/weibo?q=马拉松" },
+        { "rank": 5, "title": "新剧定档引热议", "heat": "489万", "url": "https://s.weibo.com/weibo?q=新剧" },
+        { "rank": 6, "title": "高考倒计时提醒", "heat": "445万", "url": "https://s.weibo.com/weibo?q=高考" },
+        { "rank": 7, "title": "新能源汽车补贴", "heat": "398万", "url": "https://s.weibo.com/weibo?q=新能源" },
+        { "rank": 8, "title": "职场人午休话题", "heat": "356万", "url": "https://s.weibo.com/weibo?q=午休" },
+        { "rank": 9, "title": "美食探店 vlog", "heat": "312万", "url": "https://s.weibo.com/weibo?q=探店" },
+        { "rank": 10, "title": "周末出游推荐", "heat": "287万", "url": "https://s.weibo.com/weibo?q=出游" }
+      ]
+    },
+    {
+      "source": "zhihu",
+      "sourceName": "知乎",
+      "listName": "热榜",
+      "updatedAt": "2026-05-19T08:00:00.000Z",
+      "items": [
+        { "rank": 1, "title": "如何系统学习编程", "heat": "580万", "url": "https://www.zhihu.com/search?q=编程" },
+        { "rank": 2, "title": "为什么年轻人不爱加班", "heat": "492万", "url": "https://www.zhihu.com/search?q=加班" },
+        { "rank": 3, "title": "有哪些值得推荐的书", "heat": "445万", "url": "https://www.zhihu.com/search?q=书籍" },
+        { "rank": 4, "title": "程序员如何保持成长", "heat": "398万", "url": "https://www.zhihu.com/search?q=成长" },
+        { "rank": 5, "title": "如何看待 AI 取代工作", "heat": "367万", "url": "https://www.zhihu.com/search?q=AI" },
+        { "rank": 6, "title": "高效时间管理方法", "heat": "334万", "url": "https://www.zhihu.com/search?q=时间管理" },
+        { "rank": 7, "title": "租房避坑指南", "heat": "298万", "url": "https://www.zhihu.com/search?q=租房" },
+        { "rank": 8, "title": "健身新手怎么开始", "heat": "276万", "url": "https://www.zhihu.com/search?q=健身" },
+        { "rank": 9, "title": "副业有哪些靠谱方向", "heat": "254万", "url": "https://www.zhihu.com/search?q=副业" },
+        { "rank": 10, "title": "旅行中遇到的趣事", "heat": "231万", "url": "https://www.zhihu.com/search?q=旅行" }
+      ]
+    },
+    {
+      "source": "bilibili",
+      "sourceName": "B站",
+      "listName": "热搜榜",
+      "updatedAt": "2026-05-19T08:00:00.000Z",
+      "items": [
+        { "rank": 1, "title": "【教程】一小时入门 React", "heat": "156万", "url": "https://search.bilibili.com/all?keyword=React" },
+        { "rank": 2, "title": "游戏实况：新关卡挑战", "heat": "142万", "url": "https://search.bilibili.com/all?keyword=游戏" },
+        { "rank": 3, "title": "美食 UP 主探店 vlog", "heat": "128万", "url": "https://search.bilibili.com/all?keyword=探店" },
+        { "rank": 4, "title": "科技区：手机评测", "heat": "115万", "url": "https://search.bilibili.com/all?keyword=手机" },
+        { "rank": 5, "title": "音乐：翻唱热门单曲", "heat": "103万", "url": "https://search.bilibili.com/all?keyword=翻唱" },
+        { "rank": 6, "title": "动画：新番第一集解说", "heat": "98万", "url": "https://search.bilibili.com/all?keyword=新番" },
+        { "rank": 7, "title": "知识区：经济学入门", "heat": "87万", "url": "https://search.bilibili.com/all?keyword=经济学" },
+        { "rank": 8, "title": "舞蹈：热门挑战翻跳", "heat": "76万", "url": "https://search.bilibili.com/all?keyword=舞蹈" },
+        { "rank": 9, "title": "生活：租房改造记录", "heat": "65万", "url": "https://search.bilibili.com/all?keyword=改造" },
+        { "rank": 10, "title": "影视：经典电影解说", "heat": "58万", "url": "https://search.bilibili.com/all?keyword=电影" }
+      ]
+    }
+  ]
+}
